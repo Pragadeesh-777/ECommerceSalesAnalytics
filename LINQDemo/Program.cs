@@ -7,23 +7,21 @@ namespace LINQDemo
     {
         static void Main(string[] args)
         {
-            //Console.WriteLine("Enter the number Size of an array:");
-            //string  n=Console.ReadLine();
-
-            //int[] marks = new int[int.Parse(n)];
-            //Console.WriteLine("Enter the array Elements:");
-            //for(int i=0;i<marks.Length;i++)
-            //{
-            //    marks[i]=int.Parse(Console.ReadLine());
-            //}
-
-            //var result = (from mark in marks
-            //              where mark > 50
-            //              select mark);
-            //Console.WriteLine("Elements greater than 50:");
-            //foreach(var m in result)
-            //    Console.WriteLine(m
-            //Product p1=new Product();
+            Console.WriteLine("Enter the number Size of an array:");
+            string  n=Console.ReadLine();
+            int[] marks = new int[int.Parse(n)];
+            Console.WriteLine("Enter the array Elements:");
+            for(int i=0;i<marks.Length;i++)
+            {
+               marks[i]=int.Parse(Console.ReadLine());
+            }
+            var result = (from mark in marks
+                         where mark > 50
+                         select mark);
+            Console.WriteLine("Elements greater than 50:");
+            foreach(var m in result)
+               Console.WriteLine(m
+            Product p1=new Product();
 
             List<Product> p = new List<Product>()
 {
@@ -36,7 +34,6 @@ namespace LINQDemo
         ProductCategoryId = 1,
         ProductBrandName = "Samsung"
     },
-
     new Product
     {
         ProductId = 102,
@@ -46,7 +43,6 @@ namespace LINQDemo
         ProductCategoryId = 1,
         ProductBrandName = "OnePlus"
     },
-
     new Product
     {
         ProductId = 103,
@@ -56,7 +52,6 @@ namespace LINQDemo
         ProductCategoryId = 1,
         ProductBrandName = "Apple"
     },
-
     new Product
     {
         ProductId = 104,

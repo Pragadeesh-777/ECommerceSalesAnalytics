@@ -1,0 +1,15 @@
+C:\DOTNET-PRO\LINQDemo\bin\Debug\net8.0\LINQDemo.exe
+C:\DOTNET-PRO\LINQDemo\bin\Debug\net8.0\LINQDemo.deps.json
+C:\DOTNET-PRO\LINQDemo\bin\Debug\net8.0\LINQDemo.runtimeconfig.json
+C:\DOTNET-PRO\LINQDemo\bin\Debug\net8.0\LINQDemo.dll
+C:\DOTNET-PRO\LINQDemo\bin\Debug\net8.0\LINQDemo.pdb
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\LINQDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\LINQDemo.AssemblyInfoInputs.cache
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\LINQDemo.AssemblyInfo.cs
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\LINQDemo.csproj.CoreCompileInputs.cache
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\LINQDemo.dll
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\refint\LINQDemo.dll
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\LINQDemo.pdb
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\LINQDemo.genruntimeconfig.cache
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\ref\LINQDemo.dll
+C:\DOTNET-PRO\LINQDemo\obj\Debug\net8.0\LINQDemo.csproj.Up2Date

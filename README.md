@@ -2,6 +2,8 @@
 Use Case: E-Commerce Sales Analytics Engine
 Question:
 You are building a reporting dashboard for an e-commerce platform. You have a collection of Order objects representing recent customer purchases. Using LINQ, write queries to extract specific business insights from the raw data without using traditional foreach loops or if statements.
+
+
 Given Data Model:
 public class Order
 {
@@ -11,6 +13,8 @@ public class Order
     public decimal TotalAmount { get; set; }
     public bool IsDelivered { get; set; }
 }
+
+
 
 // Sample Data
             List<Order> orders = new List<Order>

@@ -82,13 +82,10 @@ namespace LINQDemo
                 Console.WriteLine($"Brand: {product.ProductBrandName}");
                 Console.WriteLine("-----------------------");
             }
-            Console.WriteLine("..............................................");
             Console.WriteLine("After performing the query:");
-            
             var result= from product in p
                         where product.ProductPrice > 50000
                         select product;
-
             foreach (Product product in result)
             {
                 Console.WriteLine($"ID: {product.ProductId}");
@@ -108,13 +105,6 @@ namespace LINQDemo
                          };
             foreach(var res in result1)
                 Console.WriteLine();
-
-
-
-
-
-
-
         }
     }
 }
